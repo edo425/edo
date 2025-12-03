@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Glassmorphism Calculator",
+  "description": "A fully functional advanced calculator with a modern, responsive, glassmorphism UI. It features basic math, scientific functions, calculation history, memory functions, and dark/light themes.",
+  "requestFramePermissions": []
+}
